@@ -1,5 +1,7 @@
 # Route X
 
+**[Open Route X — GitHub Pages](https://vedantsaxena631-debug.github.io/routex/)** · Requires initial Pages activation.
+
 A responsive smart-city bus tracking and ticketing prototype for Gwalior.
 
 ## Run locally
